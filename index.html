@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kailash Sardar – Freelance Website Developer</title>
+    <meta
+      name="description"
+      content="Hire Kailash Sardar for modern, responsive business websites, e-commerce stores, and high-converting landing pages built for growth."
+    />
+    <meta name="author" content="Kailash Sardar" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kailash Sardar" />
+    <meta property="og:title" content="Kailash Sardar – Freelance Website Developer" />
+    <meta
+      property="og:description"
+      content="Hire Kailash Sardar for modern, responsive business websites, e-commerce stores, and high-converting landing pages built for growth."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kailash Sardar – Freelance Website Developer" />
+    <meta
+      name="twitter:description"
+      content="Hire Kailash Sardar for modern, responsive business websites, e-commerce stores, and high-converting landing pages built for growth."
+    />
+
+    <!-- Fonts: Bricolage Grotesque (Display), Plus Jakarta Sans (Body), JetBrains Mono (Tabular data/indices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      try {
+        const stored = localStorage.getItem('ks_theme');
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Kailash Sardar – Freelance Website Development",
+        "description": "Freelance website developer helping businesses, startups, and entrepreneurs build modern, responsive, and high-converting websites.",
+        "provider": {
+          "@type": "Person",
+          "name": "Kailash Sardar",
+          "jobTitle": "Freelance Website Developer"
+        },
+        "priceRange": "₹2,999 - ₹9,999+",
+        "areaServed": "Worldwide"
+      }
+    </script>
+  </head>
+  <body class="bg-[#FAFAFB] text-[#0B0F19] antialiased selection:bg-[#1D4ED8]/15 selection:text-[#1D4ED8] dark:bg-[#07090E] dark:text-[#F8FAFC] dark:selection:bg-[#3B82F6]/25 dark:selection:text-[#93C5FD]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

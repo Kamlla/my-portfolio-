@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #fafafb;
+  --color-surface: #ffffff;
+  --color-subtle: #f3f4f6;
+  --color-ink: #0b0f19;
+  --color-ink-muted: #4b5563;
+  --color-accent: #1d4ed8;
+  --color-accent-hover: #1e40af;
+
+  --color-dark-canvas: #07090e;
+  --color-dark-surface: #0f141e;
+  --color-dark-subtle: #151c29;
+  --color-dark-ink: #f8fafc;
+  --color-dark-ink-muted: #94a3b8;
+  --color-dark-accent: #3b82f6;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .dark body {
+    letter-spacing: 0.006em;
+  }
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(11, 15, 25, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 15, 25, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.dark .hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(248, 250, 252, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(248, 250, 252, 0.045) 1px, transparent 1px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes marquee {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-marquee {
+    animation: marquee 38s linear infinite;
+  }
+
+  .animate-marquee:hover {
+    animation-play-state: paused;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
